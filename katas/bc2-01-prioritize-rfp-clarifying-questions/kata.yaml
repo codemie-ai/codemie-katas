@@ -1,0 +1,19 @@
+id: "bc2-01-prioritize-rfp-clarifying-questions"
+version: "1.0.0"
+title: "Prioritize RFP clarifying questions with DIAL"
+description: >
+  A ranked list of at most 5 clarifying questions, each with a one-line
+  reason, plus assumption wording for the rest, and a saved prompt
+  template.
+level: "intermediate"
+duration_minutes: 15
+tags:
+  - "dial"
+roles:
+  - "senior-consultant"
+  - "consultant"
+  - "manager"
+status: "draft"
+author:
+  name: "TODO_AUTHOR_NAME"
+  email: "TODO_AUTHOR_EMAIL"
