@@ -1,1 +1,18 @@
-
+id: "bc2-02-synthesize-interviews"
+version: "1.0.0"
+title: "Synthesize interviews without erasing disagreement with M365 Copilot"
+description: >
+  An evidence matrix with supported themes, contradictions, isolated
+  observations and unknowns, every finding tied to a note ID, plus a
+  saved prompt.
+level: "intermediate"
+duration_minutes: 15
+tags:
+  - "m365-copilot"
+roles:
+  - "senior-consultant"
+  - "consultant"
+status: "draft"
+author:
+  name: "TODO_AUTHOR_NAME"
+  email: "TODO_AUTHOR_EMAIL"
